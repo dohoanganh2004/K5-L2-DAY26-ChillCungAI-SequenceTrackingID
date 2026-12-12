@@ -106,8 +106,8 @@ Mình dùng Claude Code trong bài này, cụ thể:
 
 **Bài học:**
 
-- Phải xem cả point cloud lẫn ảnh camera. Có vật còn điểm LiDAR nhưng đã ra khỏi ảnh, và có vật thấy trong ảnh nhưng quá ít điểm.
+- Phải kiểm tra  cả point cloud lẫn ảnh camera. Có vật còn điểm LiDAR nhưng đã ra khỏi ảnh, và có vật thấy trong ảnh nhưng quá ít điểm.
 - Nên chốt kích thước chung cho từng xe trước khi gán, vì chỉ thấy một phía thì mỗi người ước lượng một kiểu.
 - Chế độ Track nội suy giúp gán nhanh, nhưng vẫn phải xem từng frame vì vật không di chuyển đều và mức che thay đổi liên tục.
 
-[CẦN ĐIỀN: 1–2 câu cảm nhận của riêng bạn]
+- Phải trao đổi kỹ và chốt guideline với nhóm để tránh xung đột giữa các thành viên gây ảnh hưởng xấu tới kết quả bài là,

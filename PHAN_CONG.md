@@ -5,15 +5,15 @@ Cách làm chi tiết xem [HUONG_DAN.md](HUONG_DAN.md), chuẩn gán nhãn xem [
 
 | TV (STT) | Họ tên | Vai trò | Khúc frame |
 |---|---|---|---|
-| TV1 | (chưa điền) | Trưởng nhóm | 0–4 |
-| TV2 | (chưa điền) | Giữ guideline | 4–9 |
-| TV3 | (chưa điền) | Giữ sổ ID | 9–15 |
-| TV4 | (chưa điền) | QC, báo cáo nhóm, kiểm hướng và kích thước | 15–24 |
+| TV1 | Nguyễn Hoài Nam (`2A202603186`) | Trưởng nhóm | 0–4 |
+| TV2 | Đỗ Hoàng Anh (`2A202603187`) | Giữ guideline | 4–9 |
+| TV3 | Nguyễn Quốc Thắng (`2A202603158`) | Giữ sổ ID | 9–15 |
+| TV4 | Nguyễn Quang Thức (`2A202603116`) | QC, báo cáo nhóm, kiểm hướng và kích thước | 15–24 |
 
 ## TV1 — Trưởng nhóm, frame 0–4
 
 **Phút 0–40: chuẩn bị**
-- [ ] Mời collaborator, điền bảng trong `TEAM.md`, chép 3 sổ từ `mau/` ra thư mục gốc, push
+- [x] Mời collaborator, điền bảng trong `TEAM.md`, chép 3 sổ từ `mau/` ra thư mục gốc, push
 - [ ] Bật CVAT 2.81.0, tạo task `P1`, đọc guideline
 - [ ] Tự gán frame 0 và 12, so kết quả với nhóm
 

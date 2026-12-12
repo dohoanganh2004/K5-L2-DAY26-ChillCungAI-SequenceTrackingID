@@ -25,13 +25,13 @@ Cách làm chi tiết xem [HUONG_DAN.md](HUONG_DAN.md), chuẩn gán nhãn xem [
 - [x] Chạy `tools/kiem_tra.py --phase 1 --so-nguoi 4`, push commit `Phase 1` **trước phút 130**
 
 **Phút 140–225: Phase 2**
-- [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
-- [ ] Gộp track frame 0–4, cấp `gid` đầu tiên (từ 1), báo TV2 các `gid` ở frame 4 và báo TV3 ghi sổ
-- [ ] Nộp `nop_bai/p2/1.json` và `nop_bai/p2/goc/1.json`
+- [x] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
+- [x] Gộp track frame 0–4, cấp `gid` đầu tiên (từ 1), báo TV2 các `gid` ở frame 4 và báo TV3 ghi sổ
+- [x] Nộp `nop_bai/p2/1.json` và `nop_bai/p2/goc/1.json`
 - [ ] Ghép Phase 2 với `--track`, giao lỗi cho người liên quan, ghép lại, tạo `nop_bai/p2/nhom.json`
 
 **Phút 225–240: nộp bài**
-- [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
+- [x] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
 - [ ] Chạy `tools/kiem_tra.py --phase 2 --so-nguoi 4`, push, mở thử repo ở cửa sổ ẩn danh
 - [ ] **Tự nộp link repo trên LMS**
 

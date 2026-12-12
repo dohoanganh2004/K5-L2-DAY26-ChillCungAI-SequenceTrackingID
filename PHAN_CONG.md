@@ -1,62 +1,113 @@
 # Phân công công việc — nhóm 4 người
 
-Xong việc nào thì đổi `[ ]` thành `[x]`. Thông tin thành viên chính thức nằm ở [TEAM.md](TEAM.md); cách làm xem [HUONG_DAN.md](HUONG_DAN.md).
+Mỗi người chỉ cần xem mục của mình và làm lần lượt từ trên xuống. Xong việc nào thì đổi `[ ]` thành `[x]`.
+Cách làm chi tiết xem [HUONG_DAN.md](HUONG_DAN.md), chuẩn gán nhãn xem [GUIDELINE.md](GUIDELINE.md).
 
-| TV (STT) | Họ tên | Vai trò | Khúc frame | So frame trùng với | Kiểm chéo khúc của |
-|---|---|---|---|---|---|
-| TV1 | (chưa điền) | Trưởng nhóm | 0–4 | TV2 (frame 4) | TV2 |
-| TV2 | (chưa điền) | Giữ guideline | 4–9 | TV1 (frame 4), TV3 (frame 9) | TV3 |
-| TV3 | (chưa điền) | Giữ sổ ID | 9–15 | TV2 (frame 9), TV4 (frame 15) | TV4 |
-| TV4 | (chưa điền) | QC, báo cáo nhóm, kiểm hướng và kích thước | 15–24 | TV3 (frame 15) | TV1 |
-
-## Việc chung của cả 4 người
-
-| Phút | Việc | TV1 | TV2 | TV3 | TV4 |
-|---|---|---|---|---|---|
-| 0–20 | Bật CVAT 2.81.0, tạo task `P1`, đọc [GUIDELINE.md](GUIDELINE.md) | [ ] | [ ] | [ ] | [ ] |
-| 20–40 | Tự gán frame 0 và 12, so kết quả với nhóm | [ ] | [ ] | [ ] | [ ] |
-| 40–110 | Gán cuboid khúc của mình, xuất vào `nop_bai/p1/` và `nop_bai/p1/goc/` | [ ] | [ ] | [ ] | [ ] |
-| 110–130 | Kiểm chéo, sửa lỗi trong khúc của mình | [ ] | [ ] | [ ] | [ ] |
-| 140–200 | Gộp track, điền `gid`, xuất vào `nop_bai/p2/` và `nop_bai/p2/goc/` | [ ] | [ ] | [ ] | [ ] |
-| 225–240 | Viết báo cáo cá nhân và phần của mình trong `TEAM.md` | [ ] | [ ] | [ ] | [ ] |
-| 225–240 | **Tự nộp link repo trên LMS** | [ ] | [ ] | [ ] | [ ] |
+| TV (STT) | Họ tên | Vai trò | Khúc frame |
+|---|---|---|---|
+| TV1 | (chưa điền) | Trưởng nhóm | 0–4 |
+| TV2 | (chưa điền) | Giữ guideline | 4–9 |
+| TV3 | (chưa điền) | Giữ sổ ID | 9–15 |
+| TV4 | (chưa điền) | QC, báo cáo nhóm, kiểm hướng và kích thước | 15–24 |
 
 ## TV1 — Trưởng nhóm, frame 0–4
 
+**Phút 0–40: chuẩn bị**
 - [ ] Mời collaborator, điền bảng trong `TEAM.md`, chép 3 sổ từ `mau/` ra thư mục gốc, push
-- [ ] Phase 1: nộp `1.json`, kiểm chéo khúc TV2, so frame 4 với TV2
-- [ ] Ghép Phase 1 bằng `tools/ghep.py`, giao từng dòng lệch cho người liên quan, tạo `nop_bai/p1/nhom.json`
+- [ ] Bật CVAT 2.81.0, tạo task `P1`, đọc guideline
+- [ ] Tự gán frame 0 và 12, so kết quả với nhóm
+
+**Phút 40–130: Phase 1**
+- [ ] Gán cuboid frame 0–4, nộp `nop_bai/p1/1.json` và `nop_bai/p1/goc/1.json`
+- [ ] So frame 4 với TV2, kiểm chéo khúc của TV2 và gửi lỗi cho TV4 ghi sổ
+- [ ] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/1.json`
+- [ ] Ghép bằng `tools/ghep.py`, giao từng dòng lệch cho người liên quan, tạo `nop_bai/p1/nhom.json`
 - [ ] Chạy `tools/kiem_tra.py --phase 1 --so-nguoi 4`, push commit `Phase 1` **trước phút 130**
-- [ ] Phase 2: cấp `gid` đầu tiên (từ 1), báo TV2 các `gid` ở frame 4
-- [ ] Ghép Phase 2 với `--track`, tạo `nop_bai/p2/nhom.json`
+
+**Phút 140–225: Phase 2**
+- [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
+- [ ] Gộp track frame 0–4, cấp `gid` đầu tiên (từ 1), báo TV2 các `gid` ở frame 4 và báo TV3 ghi sổ
+- [ ] Nộp `nop_bai/p2/1.json` và `nop_bai/p2/goc/1.json`
+- [ ] Ghép Phase 2 với `--track`, giao lỗi cho người liên quan, ghép lại, tạo `nop_bai/p2/nhom.json`
+
+**Phút 225–240: nộp bài**
+- [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
 - [ ] Chạy `tools/kiem_tra.py --phase 2 --so-nguoi 4`, push, mở thử repo ở cửa sổ ẩn danh
+- [ ] **Tự nộp link repo trên LMS**
 
 ## TV2 — Giữ guideline, frame 4–9
 
-- [ ] Điều hành phần so frame 0 và 12, ghi các điểm đã chốt vào `QUYET_DINH.md`
-- [ ] Phase 1: nộp `2.json`, kiểm chéo khúc TV3, so frame 4 với TV1 và frame 9 với TV3
-- [ ] Khi có bất đồng: tra guideline, cho nhóm biểu quyết, chốt và ghi sổ
-- [ ] Phase 2: nhận `gid` ở frame 4 từ TV1, cấp số mới cho vật mới, báo TV3 các `gid` ở frame 9
+**Phút 0–40: chuẩn bị**
+- [ ] Bật CVAT 2.81.0, tạo task `P1`, đọc guideline
+- [ ] Tự gán frame 0 và 12
+- [ ] Điều hành phần so kết quả frame 0 và 12, ghi các điểm đã chốt vào `QUYET_DINH.md`
+
+**Phút 40–130: Phase 1**
+- [ ] Gán cuboid frame 4–9, nộp `nop_bai/p1/2.json` và `nop_bai/p1/goc/2.json`
+- [ ] So frame 4 với TV1 và frame 9 với TV3, kiểm chéo khúc của TV3 và gửi lỗi cho TV4 ghi sổ
+- [ ] Khi có bất đồng: tra guideline, cho nhóm biểu quyết, chốt và ghi vào `QUYET_DINH.md`
+- [ ] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/2.json` để TV1 ghép
+
+**Phút 140–225: Phase 2**
+- [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
+- [ ] Gộp track frame 4–9, nhận `gid` ở frame 4 từ TV1, cấp số mới cho vật mới
+- [ ] Báo TV3 các `gid` ở frame 9 và các số mới để ghi sổ
+- [ ] Nộp `nop_bai/p2/2.json` và `nop_bai/p2/goc/2.json`, sửa lỗi sau khi TV1 ghép
 - [ ] Gửi TV4 các ca khó để viết báo cáo nhóm
+
+**Phút 225–240: nộp bài**
+- [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
+- [ ] **Tự nộp link repo trên LMS**
 
 ## TV3 — Giữ sổ ID, frame 9–15
 
-- [ ] Phase 1: nộp `3.json`, kiểm chéo khúc TV4, so frame 9 với TV2 và frame 15 với TV4
-- [ ] Phase 2: nhận `gid` ở frame 9 từ TV2, cấp số mới cho vật mới, báo TV4 các `gid` ở frame 15
-- [ ] Giữ `SO_ID.csv`: mỗi `gid` một dòng, không cấp trùng số
-- [ ] Sau khi ghép: đối chiếu `SO_ID.csv` với các `gid` trong `nhom_p2.json`
+**Phút 0–40: chuẩn bị**
+- [ ] Bật CVAT 2.81.0, tạo task `P1`, đọc guideline
+- [ ] Tự gán frame 0 và 12, so kết quả với nhóm
+
+**Phút 40–130: Phase 1**
+- [ ] Gán cuboid frame 9–15, nộp `nop_bai/p1/3.json` và `nop_bai/p1/goc/3.json`
+- [ ] So frame 9 với TV2 và frame 15 với TV4, kiểm chéo khúc của TV4 và gửi lỗi cho TV4 ghi sổ
+- [ ] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/3.json` để TV1 ghép
+
+**Phút 140–225: Phase 2**
+- [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
+- [ ] Gộp track frame 9–15, nhận `gid` ở frame 9 từ TV2, cấp số mới cho vật mới
+- [ ] Báo TV4 các `gid` ở frame 15
+- [ ] Nộp `nop_bai/p2/3.json` và `nop_bai/p2/goc/3.json`, sửa lỗi sau khi TV1 ghép
+- [ ] Ghi `SO_ID.csv` cho cả nhóm: mỗi `gid` một dòng, không trùng số
+- [ ] Đối chiếu `SO_ID.csv` với các `gid` trong `nop_bai/p2/nhom.json`
+
+**Phút 225–240: nộp bài**
+- [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
+- [ ] **Tự nộp link repo trên LMS**
 
 ## TV4 — QC và báo cáo nhóm, frame 15–24
 
-- [ ] Phase 1: nộp `4.json`, kiểm chéo khúc TV1, so frame 15 với TV3
-- [ ] Giữ `KIEM_CHEO.md`: mỗi lỗi có frame, vật, vấn đề, trạng thái sửa
-- [ ] Lưu số dòng của `khac_biet_p1.csv` và `khac_biet_p2.csv` ở **lần ghép đầu** và sau khi sửa
-- [ ] Rà lỗi hướng và kích thước trong hai tệp trên
-- [ ] Phase 2: nhận `gid` ở frame 15 từ TV3, cấp số mới cho vật mới
-- [ ] Tua bản ghép đủ 25 frame, chú ý chỗ nối 4→5, 9→10, 15→16
-- [ ] Viết `report/team/group_report.md`
+**Phút 0–40: chuẩn bị**
+- [ ] Bật CVAT 2.81.0, tạo task `P1`, đọc guideline
+- [ ] Tự gán frame 0 và 12, so kết quả với nhóm
 
-## Quy ước tránh xung đột Git
+**Phút 40–130: Phase 1**
+- [ ] Gán cuboid frame 15–24, nộp `nop_bai/p1/4.json` và `nop_bai/p1/goc/4.json`
+- [ ] So frame 15 với TV3, kiểm chéo khúc của TV1
+- [ ] Ghi `KIEM_CHEO.md` cho cả nhóm: frame, vật, vấn đề, trạng thái sửa
+- [ ] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/4.json` để TV1 ghép
+- [ ] Rà lỗi hướng và kích thước trong `khac_biet_p1.csv`, lưu số dòng ở **lần ghép đầu** và sau khi sửa
+
+**Phút 140–225: Phase 2**
+- [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
+- [ ] Gộp track frame 15–24, nhận `gid` ở frame 15 từ TV3, cấp số mới cho vật mới và báo TV3 ghi sổ
+- [ ] Nộp `nop_bai/p2/4.json` và `nop_bai/p2/goc/4.json`, sửa lỗi sau khi TV1 ghép
+- [ ] Rà `khac_biet_p2.csv`, lưu số dòng ở **lần ghép đầu** và sau khi sửa
+- [ ] Tua bản ghép đủ 25 frame, chú ý chỗ nối 4→5, 9→10, 15→16
+
+**Phút 225–240: nộp bài**
+- [ ] Viết `report/team/group_report.md`
+- [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
+- [ ] **Tự nộp link repo trên LMS**
+
+## Quy ước khi dùng Git
 
 - Luôn `git pull` trước khi sửa và trước khi push.
 - Mỗi sổ chỉ người giữ sổ sửa; người khác nhắn nội dung cho người đó.

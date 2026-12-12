@@ -1,4 +1,22 @@
 # Sổ quyết định
 
+> **BẢN NHÁP, chờ nhóm xác nhận.** Cột "Đã chốt" đang là đề xuất của người giữ guideline (TV2). Cả nhóm đọc, biểu quyết, sửa dòng nào chưa đồng ý rồi xóa ghi chú này.
+>
+> Nguồn so sánh: frame 0 có nhãn của TV1, TV2, TV4; frame 12 có nhãn của TV2, TV3, TV4. Tọa độ (x, y) tính bằng mét trong khung point cloud của CVAT. Kích thước ghi theo dài × rộng × cao.
+
 | # | Frame, vật | Câu hỏi | Đã chốt | Người ghi |
 |---|---|---|---|---|
+| 1 | Frame 0 và 12, xe buýt (27,4; 0,2) → (37,2; 0,3) | Guideline không có lớp Bus. TV1, TV2, TV3 gán `Truck`; TV4 gán `Van`. Chọn lớp nào? | Gán `Truck` ở mọi frame vì kích thước xe gần Truck hơn Van. TV4 đổi lại lớp, kể cả khúc 15–24. | TV2 |
+| 2 | Frame 0 và 12, xe buýt | Chủ yếu thấy đuôi xe nên chiều dài mỗi người ước lượng khác nhau: 10,5 m (TV1, TV3), 9,0 m (TV2), 8,3 m (TV4). Dùng số nào? | Dùng chung 10,5 × 2,46 × 2,98 và đặt `uncertain = có` vì không thấy đầu xe. Giữ cố định đuôi xe khi chỉnh chiều dài. | TV2 |
+| 3 | Frame 0 và 12, người và xe đạp có x âm, ví dụ (-6,5; -4,7) và (-24,7; 7,1) ở frame 0 | TV4 gán 9 vật phía sau xe ghi hình, những người khác không gán. LiDAR có điểm nhưng camera không thấy thì có gán không? | Không gán, theo guideline mục 1: vật phải nhìn thấy trong ảnh camera. Xóa các khối này ở mọi frame. | TV2 |
+| 4 | Frame 12, bốn người bên phải (15,3; -8,3), (15,8; -6,0), (15,8; -6,7), (15,9; -7,4) | TV2 và TV4 vẫn gán, TV3 không gán. Bốn người này đã ra khỏi ảnh nhưng vẫn còn điểm LiDAR. | Không gán khi vật đã ra khỏi ảnh. Nếu vẽ bằng Track thì bấm Outside (`O`) ở frame đầu tiên không còn thấy. | TV2 |
+| 5 | Frame 4, người áo nâu (12,7; -8,3); frame 9, người áo khoác tối (14,8; -6,0) | Vật chỉ còn một phần ở mép ảnh thì có gán không? | Còn nhận ra được trong ảnh thì gán, vẽ khối theo kích thước thật và đặt `truncated = có`. Chỉ còn một mẩu không nhận ra được thì bỏ. | TV2 |
+| 6 | Frame 0 và 12, người đi bộ | Cùng một người nhưng kích thước lệch quá 15%: TV1 và TV3 dài khoảng 0,6 m, TV4 thường dài 0,97 m, TV2 từ 0,46 đến 0,98 m. Lấy thế nào? | Mỗi người dùng một cỡ ôm sát thân, tính cả balô và túi; mốc tham khảo 0,6 × 0,6 × 1,75. Cùng một Track chỉ cho lệch dài/rộng tối đa 0,2 m theo bước chân. Không dùng khối dài gần 1 m nếu đám điểm không cho thấy. | TV2 |
+| 7 | Frame 0 và 12, xe đen đỗ (24; 6,1) | TV1 và TV3 dài 3,84 m, TV4 dài 3,67 m, TV2 dài 4,50 m ở frame 0 và 4,24 m ở frame 12. | `Car`, dùng chung 3,84 × 1,78 × 1,60 ở mọi frame. TV2 sửa lại khối để kích thước không đổi giữa các frame. | TV2 |
+| 8 | Frame 0 và 12, xe đỗ bị xe đen che (31,5; 6,4) | Chiều cao lệch nhiều: TV2 1,00–1,11 m, TV1 và TV3 1,34 m, TV4 1,63 m. `occlusion` cũng khác nhau. | `Car`, dùng chung 4,05 × 1,78 × 1,34, không co theo đám điểm. Đặt `occlusion = 2` khi bị che quá nửa và `1` khi hiện rõ hơn, xét theo ảnh từng frame. | TV2 |
+| 9 | Frame 0 và 4, xe đỗ xa (39,1; 6,1) | TV1 gán (12 điểm ở frame 0, 26 điểm ở frame 4), TV2 và TV4 bỏ sót. | Gán `Car`, 3,80 × 1,72 × 1,42, `uncertain = có`, `occlusion` xét theo ảnh từng frame. Chỉ gán ở frame thấy trong ảnh và có từ 10 điểm. Dưới 10 điểm thì không gán. | TV2 |
+| 10 | Frame 0, van xanh (41,2; 3,4) | TV1 và TV2 gán, TV4 chỉ bắt đầu từ frame 1. Giới hạn 40 m đo từ đâu tới đâu? | Đo từ xe ghi hình ở chính frame đó đến tâm khối, không đo từ gốc tọa độ. Vì vậy bỏ van ở frame 0 và các frame tâm khối còn xa hơn 40 m. | TV2 |
+| 11 | Frame 0 và 12, van xanh | TV1, TV3, TV4 dài 4,68 m; TV2 dài 5,50 m. Chiều rộng từ 1,92 đến 2,29 m. | `Van`, dùng chung 4,68 × 1,92 × 1,95 ở mọi frame. | TV2 |
+| 12 | Frame 4 và 9, người áo trắng đứng xa bên phải (20,7; -9,2) và (22,0; -9,2) | Người này vẫn thấy được nhưng chỉ có khoảng 5 và 3 điểm LiDAR. Có gán không? | Không gán ở frame dưới 10 điểm, gán lại khi đủ 10 điểm. Ở Phase 2 vẫn giữ cùng một Track và `gid`. | TV2 |
+| 13 | Frame 0, hai người sau xe đỗ bên trái (20,8; 8,0) và (20,7; 8,7) | TV1 đặt `occlusion = 2`, TV2 và TV4 để `0`. | Xét theo ảnh từng frame: thấy gần đủ là `0`, che dưới nửa là `1`, che quá nửa là `2`. Ở frame 0 đặt `2`. Không để mặc định `0` khi vật bị che. | TV2 |
+| 14 | Frame 12, hai người ở xa sau dãy xe đỗ (45,5; 8,6) và (46,3; 9,3) | TV3 gán (10 và 14 điểm), TV2 và TV4 bỏ sót. x lớn hơn 40 thì có gán không? | Gán nếu cách xe ghi hình tối đa 40 m (theo dòng 10), thấy trong ảnh và có từ 10 điểm. Đặt `occlusion = 2`, `uncertain = có`. Ở frame 12 cách khoảng 37 m nên gán; các frame đầu còn xa hơn 40 m nên bỏ. | TV2 |

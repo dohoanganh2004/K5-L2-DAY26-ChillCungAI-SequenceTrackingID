@@ -3,6 +3,7 @@
 ## Số liệu lần ghép đầu
 
 - `khac_biet_p1.csv`: **43 dòng bất đồng**.
+- Sau khi sửa và ghép lại: **0 dòng bất đồng**; kiểm tra Phase 1 đạt **0 lỗi**.
 - Biên TV1–TV2 tại frame 4: **10 dòng**.
 - Biên TV2–TV3 tại frame 9: **8 dòng**.
 - Các thành viên tự sửa file của mình; không sửa thư mục `goc/`.

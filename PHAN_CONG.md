@@ -89,11 +89,11 @@ Cách làm chi tiết xem [HUONG_DAN.md](HUONG_DAN.md), chuẩn gán nhãn xem [
 - [ ] Tự gán frame 0 và 12, so kết quả với nhóm
 
 **Phút 40–130: Phase 1**
-- [ ] Gán cuboid frame 15–24, nộp `nop_bai/p1/4.json` và `nop_bai/p1/goc/4.json`
-- [ ] So frame 15 với TV3, kiểm chéo khúc của TV1
-- [ ] Ghi `KIEM_CHEO.md` cho cả nhóm: frame, vật, vấn đề, trạng thái sửa
-- [ ] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/4.json` để TV1 ghép
-- [ ] Rà lỗi hướng và kích thước trong `khac_biet_p1.csv`, lưu số dòng ở **lần ghép đầu** và sau khi sửa
+- [x] Gán cuboid frame 15–24, nộp `nop_bai/p1/4.json` và `nop_bai/p1/goc/4.json`
+- [x] So frame 15 với TV3, kiểm chéo khúc của TV1
+- [x] Ghi `KIEM_CHEO.md` cho cả nhóm: frame, vật, vấn đề, trạng thái sửa
+- [x] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/4.json` để TV1 ghép
+- [x] Rà lỗi hướng và kích thước trong `khac_biet_p1.csv`, lần ghép đầu 43 dòng, sau khi sửa 0 dòng
 
 **Phút 140–225: Phase 2**
 - [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`

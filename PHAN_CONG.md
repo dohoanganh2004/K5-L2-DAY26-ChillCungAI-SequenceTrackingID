@@ -96,15 +96,15 @@ Cách làm chi tiết xem [HUONG_DAN.md](HUONG_DAN.md), chuẩn gán nhãn xem [
 - [x] Rà lỗi hướng và kích thước trong `khac_biet_p1.csv`, lần ghép đầu 43 dòng, sau khi sửa 0 dòng
 
 **Phút 140–225: Phase 2**
-- [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
-- [ ] Gộp track frame 15–24, nhận `gid` ở frame 15 từ TV3, cấp số mới cho vật mới và báo TV3 ghi sổ
-- [ ] Nộp `nop_bai/p2/4.json` và `nop_bai/p2/goc/4.json`, sửa lỗi sau khi TV1 ghép
-- [ ] Rà `khac_biet_p2.csv`, lưu số dòng ở **lần ghép đầu** và sau khi sửa
-- [ ] Tua bản ghép đủ 25 frame, chú ý chỗ nối 4→5, 9→10, 15→16
+- [x] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
+- [x] Gộp track frame 15–24, nhận `gid` ở frame 15 từ TV3, cấp số mới cho vật mới và báo TV3 ghi sổ
+- [x] Nộp `nop_bai/p2/4.json` và `nop_bai/p2/goc/4.json`, sửa lỗi sau khi TV1 ghép
+- [x] Rà `khac_biet_p2.csv`: lần ghép đầu 2 dòng, sau khi sửa 0 dòng
+- [x] Tua bản ghép đủ 25 frame, chú ý chỗ nối 4→5, 9→10, 15→16
 
 **Phút 225–240: nộp bài**
-- [ ] Viết `report/team/group_report.md`
-- [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
+- [x] Viết `report/team/group_report.md`
+- [x] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
 - [ ] **Tự nộp link repo trên LMS**
 
 ## Quy ước khi dùng Git

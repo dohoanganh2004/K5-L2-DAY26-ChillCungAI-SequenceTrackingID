@@ -38,17 +38,18 @@ File cần TV4 sửa: `nop_bai/p1/4.json`.
 
 | Frame | Vật/vùng | Vấn đề cần xử lý | Trạng thái |
 |---|---|---|---|
-| 15 | Xe `(27.3;3.7)` và `(39.6;0.3)` | Biên bản đề xuất đổi nhãn/kích thước/hướng: xe buýt `Truck 10.5×2.46×2.98`, van `Van 4.68×1.92×1.95`, kiểm tra yaw `180°` theo ảnh. | Chưa sửa |
-| 16–24 | Xe buýt và van xanh | Bổ sung/sửa đúng lớp, kích thước, hướng; xóa từ frame đã ra khỏi ảnh. | Chưa sửa |
-| 15–24 | Cyclist, Car xanh đậm, Pedestrian bên phải | Có dấu hiệu gán thừa vật không còn thấy trong ảnh camera; rà và xóa. | Chưa sửa |
-| 15–24 | `C2`, `C3`, 3 Pedestrian bên phải | Rà hướng, biên bản đề xuất yaw `180°`. | Chưa sửa |
-| 15–24 | Pedestrian kích thước `0.97×0.70×1.89` hoặc cao `2.13` | Thu gọn ôm sát thân theo `QUYET_DINH.md` mục 6. | Chưa sửa |
+| 15 | Xe `(27.3;3.7)` và `(39.6;0.3)` | Biên bản đề xuất đổi nhãn/kích thước/hướng: xe buýt `Truck 10.5×2.46×2.98`, van `Van 4.68×1.92×1.95`, kiểm tra yaw `180°` theo ảnh. | Đã sửa |
+| 16–24 | Xe buýt và van xanh | Bổ sung/sửa đúng lớp, kích thước, hướng; xóa từ frame đã ra khỏi ảnh. | Đã sửa một phần; còn rà bổ sung |
+| 15–24 | Cyclist, Car xanh đậm, Pedestrian bên phải | Có dấu hiệu gán thừa vật không còn thấy trong ảnh camera; rà và xóa. | Đã sửa |
+| 15–24 | `C2`, `C3`, 3 Pedestrian bên phải | Rà hướng, biên bản đề xuất yaw `180°`. | Đã sửa |
+| 15–24 | Pedestrian kích thước `0.97×0.70×1.89` hoặc cao `2.13` | Thu gọn ôm sát thân theo `QUYET_DINH.md` mục 6. | Đã sửa |
 | 17–24 | Xe đỗ thứ 4 `C4` | Bổ sung `Car 3.80×1.72×1.42` nếu còn thấy và đủ điểm. | Chưa sửa |
 | 15–24 | Pedestrian xa bên phải/bên trái | Bổ sung khi thấy trong ảnh, ≤40 m và đủ ≥10 điểm. | Chưa sửa |
-| 15–24 | Thuộc tính | Rà `occlusion`, `truncated` ở mép ảnh và `uncertain` cho xe buýt. | Chưa sửa |
+| 15–24 | Thuộc tính | Rà `occlusion`, `truncated` ở mép ảnh và `uncertain` cho xe buýt. | Đã rà frame 15; các frame còn lại cần rà tiếp |
 
 ## Quy trình tiếp theo
 
 1. TV2, TV3, TV4 tự sửa file Phase 1 của mình; không sửa `goc/`.
 2. Báo lại cho TV4 để cập nhật trạng thái trong biên bản.
 3. TV1 ghép lại Phase 1 và ghi số dòng `khac_biet_p1.csv` sau xử lý.
+

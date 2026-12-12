@@ -14,15 +14,15 @@ Cách làm chi tiết xem [HUONG_DAN.md](HUONG_DAN.md), chuẩn gán nhãn xem [
 
 **Phút 0–40: chuẩn bị**
 - [x] Mời collaborator, điền bảng trong `TEAM.md`, chép 3 sổ từ `mau/` ra thư mục gốc, push
-- [ ] Bật CVAT 2.81.0, tạo task `P1`, đọc guideline
-- [ ] Tự gán frame 0 và 12, so kết quả với nhóm
+- [x] Bật CVAT 2.81.0, tạo task `P1`, đọc guideline
+- [x] Tự gán frame 0 và 12, so kết quả với nhóm
 
 **Phút 40–130: Phase 1**
-- [ ] Gán cuboid frame 0–4, nộp `nop_bai/p1/1.json` và `nop_bai/p1/goc/1.json`
-- [ ] So frame 4 với TV2, kiểm chéo khúc của TV2 và gửi lỗi cho TV4 ghi sổ
-- [ ] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/1.json`
-- [ ] Ghép bằng `tools/ghep.py`, giao từng dòng lệch cho người liên quan, tạo `nop_bai/p1/nhom.json`
-- [ ] Chạy `tools/kiem_tra.py --phase 1 --so-nguoi 4`, push commit `Phase 1` **trước phút 130**
+- [x] Gán cuboid frame 0–4, nộp `nop_bai/p1/1.json` và `nop_bai/p1/goc/1.json`
+- [x] So frame 4 với TV2, kiểm chéo khúc của TV2 và gửi lỗi cho TV4 ghi sổ
+- [x] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/1.json`
+- [x] Ghép bằng `tools/ghep.py`, giao từng dòng lệch cho người liên quan, tạo `nop_bai/p1/nhom.json`
+- [x] Chạy `tools/kiem_tra.py --phase 1 --so-nguoi 4`, push commit `Phase 1` **trước phút 130**
 
 **Phút 140–225: Phase 2**
 - [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`

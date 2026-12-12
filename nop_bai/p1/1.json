@@ -229,54 +229,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
-          },
-          {
-            "name": "gid",
-            "value": ""
-          }
-        ],
-        "elements": []
-      },
-      {
-        "type": "cuboid",
-        "occluded": false,
-        "z_order": 0,
-        "rotation": 0.0,
-        "points": [
-          41.21,
-          3.445,
-          -0.765,
-          0.0,
-          0.0,
-          3.1416,
-          4.68,
-          1.92,
-          1.95,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "frame": 0,
-        "label": "Van",
-        "group": 0,
-        "source": "manual",
-        "attributes": [
-          {
-            "name": "occlusion",
-            "value": "1"
-          },
-          {
-            "name": "truncated",
-            "value": "không"
-          },
-          {
-            "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -1075,7 +1028,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -1874,7 +1827,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -2720,7 +2673,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -3566,7 +3519,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",

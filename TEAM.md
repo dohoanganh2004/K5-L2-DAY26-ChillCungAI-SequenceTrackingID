@@ -15,7 +15,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 |   1 | Nguyễn Hoài Nam | 2A202603186 | hoainguyennam10@gmail.com | 0–4 | Trưởng nhóm |
 |   2 | Đỗ Hoàng Anh | 2A202603187 | dohoanganh92004@gmail.com | 4–9 | Giữ guideline |
 |   3 | Nguyễn Quốc Thắng | 2A202603158 | quocthang9112@gmail.com | 9–15 | Giữ sổ ID |
-|   4 | Nguyễn Quang Thức | 2A202603116 | (chưa điền) | 15–24 | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
+|   4 | Nguyễn Quang Thức | 2A202603116 | nguyenquangthuc.info@gmail.com | 15–24 | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
 
 ## Cá nhân
 

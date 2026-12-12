@@ -71,15 +71,15 @@ Cách làm chi tiết xem [HUONG_DAN.md](HUONG_DAN.md), chuẩn gán nhãn xem [
 - [x] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/3.json` để TV1 ghép
 
 **Phút 140–225: Phase 2**
-- [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
-- [ ] Gộp track frame 9–15, nhận `gid` ở frame 9 từ TV2, cấp số mới cho vật mới
-- [ ] Báo TV4 các `gid` ở frame 15
-- [ ] Nộp `nop_bai/p2/3.json` và `nop_bai/p2/goc/3.json`, sửa lỗi sau khi TV1 ghép
-- [ ] Ghi `SO_ID.csv` cho cả nhóm: mỗi `gid` một dòng, không trùng số
+- [x] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`
+- [x] Gộp track frame 9–15, nhận `gid` ở frame 9 từ TV2, cấp số mới cho vật mới
+- [x] Báo TV4 các `gid` ở frame 15
+- [x] Nộp `nop_bai/p2/3.json` và `nop_bai/p2/goc/3.json`, sửa lỗi sau khi TV1 ghép
+- [x] Ghi `SO_ID.csv` cho cả nhóm: mỗi `gid` một dòng, không trùng số
 - [ ] Đối chiếu `SO_ID.csv` với các `gid` trong `nop_bai/p2/nhom.json`
 
 **Phút 225–240: nộp bài**
-- [ ] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
+- [x] Viết báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` và phần của mình trong `TEAM.md`
 - [ ] **Tự nộp link repo trên LMS**
 
 ## TV4 — QC và báo cáo nhóm, frame 15–24

@@ -150,7 +150,7 @@
         "z_order": 0,
         "rotation": 0.0,
         "points": [
-          39.1,
+          40.0,
           6.08,
           -1.09,
           0.0,
@@ -229,7 +229,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -391,8 +391,8 @@
           0.0,
           0.0,
           0.0,
-          0.58,
-          0.56,
+          0.6,
+          0.6,
           1.82,
           0.0,
           0.0,
@@ -550,7 +550,7 @@
         "attributes": [
           {
             "name": "occlusion",
-            "value": "0"
+            "value": "2"
           },
           {
             "name": "truncated",
@@ -855,7 +855,7 @@
         "z_order": 0,
         "rotation": 0.0,
         "points": [
-          39.1,
+          40.0,
           6.08,
           -1.1,
           0.0,
@@ -934,7 +934,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -1255,7 +1255,7 @@
         "attributes": [
           {
             "name": "occlusion",
-            "value": "0"
+            "value": "1"
           },
           {
             "name": "truncated",
@@ -1302,7 +1302,7 @@
         "attributes": [
           {
             "name": "occlusion",
-            "value": "0"
+            "value": "1"
           },
           {
             "name": "truncated",
@@ -1639,7 +1639,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -2007,7 +2007,7 @@
         "attributes": [
           {
             "name": "occlusion",
-            "value": "0"
+            "value": "1"
           },
           {
             "name": "truncated",
@@ -2344,7 +2344,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -3049,7 +3049,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -3613,7 +3613,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",
@@ -4083,7 +4083,7 @@
           },
           {
             "name": "uncertain",
-            "value": "không"
+            "value": "có"
           },
           {
             "name": "gid",

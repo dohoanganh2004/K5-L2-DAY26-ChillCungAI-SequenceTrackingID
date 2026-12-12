@@ -62,13 +62,13 @@ Cách làm chi tiết xem [HUONG_DAN.md](HUONG_DAN.md), chuẩn gán nhãn xem [
 ## TV3 — Giữ sổ ID, frame 9–15
 
 **Phút 0–40: chuẩn bị**
-- [ ] Bật CVAT 2.81.0, tạo task `P1`, đọc guideline
-- [ ] Tự gán frame 0 và 12, so kết quả với nhóm
+- [x] Bật CVAT 2.81.0, tạo task `P1`, đọc guideline
+- [x] Tự gán frame 0 và 12, so kết quả với nhóm
 
 **Phút 40–130: Phase 1**
-- [ ] Gán cuboid frame 9–15, nộp `nop_bai/p1/3.json` và `nop_bai/p1/goc/3.json`
-- [ ] So frame 9 với TV2 và frame 15 với TV4, kiểm chéo khúc của TV4 và gửi lỗi cho TV4 ghi sổ
-- [ ] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/3.json` để TV1 ghép
+- [x] Gán cuboid frame 9–15, nộp `nop_bai/p1/3.json` và `nop_bai/p1/goc/3.json`
+- [x] So frame 9 với TV2 và frame 15 với TV4, kiểm chéo khúc của TV4 và gửi lỗi cho TV4 ghi sổ
+- [x] Sửa lỗi trong khúc của mình, cập nhật `nop_bai/p1/3.json` để TV1 ghép
 
 **Phút 140–225: Phase 2**
 - [ ] `git pull`, chạy lại lệnh ghép Phase 1, tạo task `P2` từ `nhom_p1.zip`

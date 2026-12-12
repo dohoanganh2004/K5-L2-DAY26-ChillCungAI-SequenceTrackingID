@@ -1,7 +1,5 @@
 # Sổ quyết định
 
-> **BẢN NHÁP, chờ nhóm xác nhận.** Cột "Đã chốt" đang là đề xuất của người giữ guideline (TV2). Cả nhóm đọc, biểu quyết, sửa dòng nào chưa đồng ý rồi xóa ghi chú này.
->
 > Nguồn so sánh: frame 0 có nhãn của TV1, TV2, TV4; frame 12 có nhãn của TV2, TV3, TV4. Tọa độ (x, y) tính bằng mét trong khung point cloud của CVAT. Kích thước ghi theo dài × rộng × cao.
 
 | # | Frame, vật | Câu hỏi | Đã chốt | Người ghi |
